@@ -43,10 +43,16 @@
   // 2026-11-06: 5일장·제주교차로 최신 유형별 순위를 반영.
   // 2026-11-15: 5일장·제주교차로 최신 유형별 순위를 반영.
   // 2026-11-17: 5일장·제주교차로 최신 유형별 순위를 반영.
+  // 2026-11-19: 5일장·제주교차로 최신 유형별 순위를 반영.
   var LISTING_DATA = {
   "nohyeong-apt": {
     "title": "\uc544\ud30c\ud2b8",
     "items": [
+      {
+        "photo": "images/listings/apartment/apt-oil-6675883.jpg",
+        "desc": "\uc81c\uc8fc\uc2dc \uc6a9\ub2f4\uc0bc\ub3d9 \u00b7 \ucd94\ucc9c/\uc6a9\ub450\uc554\ud604\ub3001\ucc28\uc544\ud30c\ud2b8 \ub9e4\ub9e4/\ub9ac\ubaa8\ub378\ub9c1\uc138\ub300/\ubc294\uac1c",
+        "link": "https://www.jejuall.com/CProperty/detail?num=6675883"
+      },
       {
         "photo": "images/listings/apartment/apt-oil-6670184.jpg",
         "desc": "\uc81c\uc8fc\uc2dc \ub178\ud615\ub3d9 \u00b7 \ub178\ud615\uc911\ud765\uc5d0\uc2a4-\ud074\ub798\uc2a4\uc544\ud30c\ud2b8 \ub9e4\ub9e4/\ud0d1\uce35\uc758\ubcf5\uce35\uad6c\uc870/\uc62c\ub9ac\ubaa8\ub378\ub9c1",
@@ -56,11 +62,6 @@
         "photo": "images/listings/apartment/apt-oil-6669962.jpg",
         "desc": "\uc81c\uc8fc\uc2dc \uc6a9\ub2f4\uc0bc\ub3d9 \u00b7 \uc6a9\ub450\uc554\ud604\ub3001\ucc28\uc544\ud30c\ud2b8 \ub9e4\ub9e4/\uc989\uc2dc\uc785\uc8fc\uac00\ub2a5/\uc77c\ubd80\ub9ac\ubaa8\ub378\ub9c1",
         "link": "https://www.jejuall.com/CProperty/detail?num=6669962"
-      },
-      {
-        "photo": "images/listings/apartment/apt-oil-6669925.jpg",
-        "desc": "\uc81c\uc8fc\uc2dc \uc6a9\ub2f4\uc0bc\ub3d9 \u00b7 \ucd94\ucc9c/\uc6a9\ub450\uc554\ud604\ub3001\ucc28\uc544\ud30c\ud2b8 \ub9e4\ub9e4/\ub9ac\ubaa8\ub378\ub9c1\uc138\ub300/\ubc294\uac1c",
-        "link": "https://www.jejuall.com/CProperty/detail?num=6669925"
       },
       {
         "photo": "images/listings/apartment/apt-oil-6666515.jpg",
@@ -88,6 +89,11 @@
     "title": "\uc8fc\ud0dd",
     "items": [
       {
+        "photo": "images/listings/photo-unavailable.svg",
+        "desc": "\uc81c\uc8fc\uc2dc \ud55c\ub9bc\uc74d \ud611\uc7ac\ub9ac \u00b7 \ud611\uc7ac\ud39c\uc158\ub9e4\ub9e4/2\uac1c\ub3d9\uc8fc\ud0dd/\uc218\uc601\uc7a5\ubc14\ubca0\ud050\uc2dc\uc124\uc644\ube44/\ud611\uc7ac\ub2e8\ub3c5\uc8fc\ud0dd\ub9e4\ub9e4",
+        "link": "https://www.jejuall.com/CProperty/detail?num=4838314"
+      },
+      {
         "photo": "images/listings/house/house-oil-6661449.jpg",
         "desc": "\uc81c\uc8fc\uc2dc \uc77c\ub3c4\uc774\ub3d9 \u00b7 \uc778\ud654\ucd08\uc778\uadfc/\uc77c\ub3c4\uc774\ub3d9\ub2e8\ub3c5\uc8fc\ud0dd/\uad6c\ub3c4\uc2ec\ub2e8\ub3c5\uc8fc\ud0dd/\uc81c\uc8fc\uc2dc\ub2e8\ub3c5\uc8fc\ud0dd",
         "link": "https://www.jejuall.com/CProperty/detail?num=6661449"
@@ -111,17 +117,17 @@
         "photo": "images/listings/house/house-oil-6634884.jpg",
         "desc": "\uc11c\uadc0\ud3ec\uc2dc \uc548\ub355\uba74 \uc0ac\uacc4\ub9ac \u00b7 *\uc0ac\uacc4\ub9ac\uc0b0\ubc29\uc0b0\ubdf0*\uc0ac\uacc4\ub9ac\ub2e8\ub3c5\uc8fc\ud0dd\ub9e4\ub9e4*\uc0ac\uacc4\ub9ac\ub18d\uc5b4\ucd0c\ubbfc\ubc15*\uac8c\uc2a4\ud2b8\ud558\uc6b0\uc2a4*",
         "link": "https://www.jejuall.com/CProperty/detail?num=6634884"
-      },
-      {
-        "photo": "images/listings/house/house-oil-6634882.jpg",
-        "desc": "\uc11c\uadc0\ud3ec\uc2dc \ud45c\uc120\uba74 \uac00\uc2dc\ub9ac \u00b7 *\ud45c\uc120\uba74\uac00\uc2dc\ub9ac\ub2e8\ub3c5\uc8fc\ud0dd\ubc0f \ud1a0\uc9c0\ud3ec\ud568 \ub9e4\ub9e4*",
-        "link": "https://www.jejuall.com/CProperty/detail?num=6634882"
       }
     ]
   },
   "villa": {
     "title": "\ube4c\ub77c",
     "items": [
+      {
+        "photo": "images/listings/villa/villa-oil-6671682.jpg",
+        "desc": "\uc11c\uadc0\ud3ec\uc2dc \uac15\uc815\ub3d9 \u00b7 \uc11c\uadc0\ud3ec\uc18c\ub178\ube4c\ub9e4\ub9e4/\uc18c\ub178\ube4c\ubcf5\uce35/\uc11c\uadc0\ud3ec\uc4f0\ub9ac\ub8f8\ub9e4\ub9e4",
+        "link": "https://www.jejuall.com/CProperty/detail?num=6671682"
+      },
       {
         "photo": "images/listings/villa/villa-oil-6670492.jpg",
         "desc": "\uc81c\uc8fc\uc2dc \uc601\ud3c9\ub3d9 \u00b7 \uc601\ud3c9\ub3d9\ud6a8\uc131\ud574\ub9c1\ud134\ucf54\ud2b81\ucc28\uc804\uc138/\ud6a8\uc131\ud574\ub9c1\ud134\ucf54\ud2b8\uc784\ub300",
@@ -136,11 +142,6 @@
         "photo": "images/listings/villa/villa-oil-6666504.jpg",
         "desc": "\uc81c\uc8fc\uc2dc \uc624\ub4f1\ub3d9 \u00b7 \uc624\ub4f1\ud734\uc5482\ucc28/\uc544\ub77c\ucd08\ud559\uad70/\uc81c\uc8fc\uc2dc\uc4f0\ub9ac\ub8f8\ub9e4\ub9e4/\uc81c\uc8fc\ube4c\ub77c\ub9e4\ub9e4",
         "link": "https://www.jejuall.com/CProperty/detail?num=6666504"
-      },
-      {
-        "photo": "images/listings/villa/villa-oil-6663661.jpg",
-        "desc": "\uc81c\uc8fc\uc2dc \uc544\ub77c\uc77c\ub3d9 \u00b7 \uc544\ub77c\ud734\uc5488\ucc28\ub9e4\ub9e4/\uc544\ub77c\ub3d9\ube4c\ub77c\ub9e4\ub9e4/\uad00\ub9ac\uc798\ub418\uc5b4\uc788\uc74c/\uc544\ub77c\ucd08/",
-        "link": "https://www.jejuall.com/CProperty/detail?num=6663661"
       },
       {
         "photo": "images/listings/villa/villa-oil-6659150.jpg",
@@ -163,6 +164,21 @@
         "link": "https://www.jejuall.com/CProperty/detail?num=6633490"
       },
       {
+        "photo": "images/listings/oneroom/oneroom-kcr-89515090.jpg",
+        "desc": "\ub3c4\ub450\uc774\ub3d9 \u00b7 \ub2e4\uac00\uad6c\ud615 \ud22c\ubca0\uc774(1.5\ub8f8) \uc2e0\uad11\uc0ac\uac70\ub9ac\uc704\uce58/\uc81c\uc8fc\uacf5\ud56d/\uc5f0\ub3d9\ubd84\ub9ac\ud615\uc6d0\ub8f8/\uc81c\uc8fc\uc2dc\ubd84\ub9ac\ud615\uc6d0\ub8f8/\uc18c\ud615\ubc18\ub824\ub3d9\ubb3c\uac00\ub2a5 33/33",
+        "link": "https://land.jejukcr.com/offer/89515090"
+      },
+      {
+        "photo": "images/listings/oneroom/oneroom-kcr-89517506.jpg",
+        "desc": "\ub3c4\ub450\uc774\ub3d9 \u00b7 \ub2e4\uac00\uad6c\ud615 \ud22c\ub8f8 \ub3c4\ub450\uc774\ub3d9\ub2e8\ub3c5\uc8fc\ud0dd/\uc5f0\ub3d9\ud22c\ub8f8/\uc81c\uc8fc\ub2e8\ub3c5\uc8fc\ud0dd/\uc81c\uc8fc\uacf5\ud56d\uc778\uadfc 49/49",
+        "link": "https://land.jejukcr.com/offer/89517506"
+      },
+      {
+        "photo": "images/listings/oneroom/oneroom-kcr-89517473.png",
+        "desc": "\uc544\ub77c\uc77c\ub3d9 \u00b7 \ub2e4\uac00\uad6c\ud615 \ud22c\ubca0\uc774(1.5\ub8f8) \uc544\ub77c\uc77c\ub3d9\ubd84\ub9ac\ud615\uc6d0\ub8f8\uc784\ub300/\uc2a4\uc704\uccb8\uc544\ud30c\ud2b8\uc778\uadfc/ 30/30",
+        "link": "https://land.jejukcr.com/offer/89517473"
+      },
+      {
         "photo": "images/listings/oneroom/oneroom-kcr-89437557.jpg",
         "desc": "\uc6a9\ub2f4\uc77c\ub3d9 \u00b7 \ub2e4\uac00\uad6c\ud615 \ud22c\ub8f8 \uc6a9\ub2f4\ud22c\ub8f8\uc784\ub300/\uc804\ub18d\ub85c\uc778\uadfc/\uc81c\uc8fc\uacf5\ud56d\uc778\uadfc 42/42",
         "link": "https://land.jejukcr.com/offer/89437557"
@@ -173,24 +189,9 @@
         "link": "https://land.jejukcr.com/offer/89437322"
       },
       {
-        "photo": "images/listings/oneroom/oneroom-kcr-89436900.png",
-        "desc": "\uc544\ub77c\uc77c\ub3d9 \u00b7 \ub2e4\uac00\uad6c\ud615 \ud22c\ubca0\uc774(1.5\ub8f8) \uc544\ub77c\uc77c\ub3d9\ubd84\ub9ac\ud615\uc6d0\ub8f8\uc784\ub300/\uc2a4\uc704\uccb8\uc544\ud30c\ud2b8\uc778\uadfc/ 30/30",
-        "link": "https://land.jejukcr.com/offer/89436900"
-      },
-      {
         "photo": "images/listings/oneroom/oneroom-kcr-89222712.jpg",
         "desc": "\ub178\ud615\ub3d9 \u00b7 \ub2e4\uc138\ub300\ud615 \uc6d0\ub8f8 \ub178\ud615\ub3d9\uc6d0\ub8f8\uc784\ub300/\ud55c\ub77c\ub300/\ud480\uc635\uc158/\ub113\uc740\uc6d0\ub8f8 62/51",
         "link": "https://land.jejukcr.com/offer/89222712"
-      },
-      {
-        "photo": "images/listings/oneroom/oneroom-kcr-89196967.jpg",
-        "desc": "\ub178\ud615\ub3d9 \u00b7 \ub2e4\uac00\uad6c\ud615 \uc6d0\ub8f8 \ub178\ud615\ub3d9\uc6d0\ub8f8\uc784\ub300/\uc81c\uc8fc\uacf5\ud56d\uc778\uadfc/\ud480\uc635\uc158\uc6d0\ub8f8 26/16",
-        "link": "https://land.jejukcr.com/offer/89196967"
-      },
-      {
-        "photo": "images/listings/oneroom/oneroom-kcr-89077762.jpg",
-        "desc": "\ub3c4\ub450\uc774\ub3d9 \u00b7 \ub2e4\uac00\uad6c\ud615 \ud22c\ub8f8 \ub3c4\ub450\uc774\ub3d9\ub2e8\ub3c5\uc8fc\ud0dd/\uc5f0\ub3d9\ud22c\ub8f8/\uc81c\uc8fc\ub2e8\ub3c5\uc8fc\ud0dd/\uc81c\uc8fc\uacf5\ud56d\uc778\uadfc 49/49",
-        "link": "https://land.jejukcr.com/offer/89077762"
       }
     ]
   },
@@ -198,40 +199,45 @@
     "title": "\uc0c1\uac00",
     "items": [
       {
+        "photo": "images/listings/sanga/sanga-oil-6094444.jpg",
+        "desc": "\uc81c\uc8fc\uc2dc \uc0bc\ub3c4\uc77c\ub3d9 \u00b7 *\uc0bc\ub3c4\uc77c\ub3d9\uc2e0\ucd95\uc0c1\uac00\uc784\ub300*\ub300\ud615\uc2e0\ucd95\uc0c1\uac00\uc784\ub300*\ub9c8\ud2b8,\uc218\ud37c\ucd94\ucc9c*",
+        "link": "https://www.jejuall.com/CProperty/detail?num=6094444"
+      },
+      {
+        "photo": "images/listings/sanga/sanga-oil-6675525.jpg",
+        "desc": "\uc81c\uc8fc\uc2dc \uc870\ucc9c\uc74d \uc2e0\ucd0c\ub9ac \u00b7 \uc870\ucc9c\ucd08\uc778\uadfc/\uc2e0\ubd81\ub85c\uc811\uc0c1\uac00\uc784\ub300/\uc870\ucc9c\uc0c1\uac00\uc784\ub300/\uc2e0\ucd0c\uc0c1\uac00\uc784\ub300",
+        "link": "https://www.jejuall.com/CProperty/detail?num=6675525"
+      },
+      {
+        "photo": "images/listings/sanga/sanga-oil-6675524.jpg",
+        "desc": "\uc81c\uc8fc\uc2dc \uc77c\ub3c4\uc77c\ub3d9 \u00b7 \uce60\uc131\ud1b5\uc0c1\uac00\uc784\ub300/\uc2a4\ud29c\ub514\uc624/\uae54\ub054\ud55c\ub0b4\ubd80/\uc0ac\ubb34\uc2e4",
+        "link": "https://www.jejuall.com/CProperty/detail?num=6675524"
+      },
+      {
+        "photo": "images/listings/sanga/sanga-oil-6671683.jpg",
+        "desc": "\uc81c\uc8fc\uc2dc \ub178\ud615\ub3d9 \u00b7 \ub178\ud615\ub3d9\uc2e0\ucd95\uc0c1\uac00\uc784\ub300/\ub300\ud615\uc0c1\uac00/\uc81c\uc8fc\uc2dc\ubcd1\uc758\uc6d0/\uc0ac\ubb34\uc2e4\uc784\ub300/",
+        "link": "https://www.jejuall.com/CProperty/detail?num=6671683"
+      },
+      {
+        "photo": "images/listings/sanga/sanga-oil-6671681.jpg",
+        "desc": "\uc81c\uc8fc\uc2dc \ub3c4\ub450\uc774\ub3d9 \u00b7 \ub3c4\ub450\ud574\uc548\ub3c4\ub85c\uc0c1\uac00\uc784\ub300/\uc81c\uc8fc\uc624\uc158\ubdf0\uc0c1\uac00\uc784\ub300/\ubbf8\uc6a9\uc2e4/\uc6e8\ub529\uc0f5/\uc2a4\ud29c\ub514\uc624",
+        "link": "https://www.jejuall.com/CProperty/detail?num=6671681"
+      },
+      {
         "photo": "images/listings/sanga/sanga-oil-6669975.jpg",
         "desc": "\uc81c\uc8fc\uc2dc \uc6a9\ub2f4\uc0bc\ub3d9 \u00b7 \uc6a9\ub2f4\ud574\uc548\ub3c4\ub85c\uc0c1\uac00/\uc0c1\uac00\uac74\ubb3c\uc784\ub300/\ud574\uc548\ub3c4\ub85c/\uc81c\uc8fc\uacf5\ud56d\uc778\uadfc",
         "link": "https://www.jejuall.com/CProperty/detail?num=6669975"
-      },
-      {
-        "photo": "images/listings/sanga/sanga-oil-6658684.png",
-        "desc": "\uc81c\uc8fc\uc2dc \uc5f0\ub3d9 \u00b7 \ud55c\ub77c\uc218\ubaa9\uc6d0\uc778\uadfc/\uc5f0\ub3d91\uce35\uc0c1\uac00\uc784\ub300/\uc5f0\ub3d9\uc74c\uc2dd\uc810\uc784\ub300/\uc8fc\ucc28\ud3b8\ub9ac",
-        "link": "https://www.jejuall.com/CProperty/detail?num=6658684"
-      },
-      {
-        "photo": "images/listings/sanga/sanga-oil-6651234.jpg",
-        "desc": "\uc81c\uc8fc\uc2dc \uc678\ub3c4\uc77c\ub3d9 \u00b7 \uc678\ub3c4\uc77c\ub3d9\ucc3d\uace0\uc784\ub300/\uc81c\uc8fc\uc2dc\ucc3d\uace0\uc784\ub300",
-        "link": "https://www.jejuall.com/CProperty/detail?num=6651234"
-      },
-      {
-        "photo": "images/listings/sanga/sanga-oil-6651232.jpg",
-        "desc": "\uc81c\uc8fc\uc2dc \ub178\ud615\ub3d9 \u00b7 \ub178\ud615\ub3d9\uc0c1\uac00\ub9e4\ub9e4/\ub178\ud615\uc624\uac70\ub9ac\uc778\uadfc/\uc8fc\ucc28\uc7a5\uc644\ube44/",
-        "link": "https://www.jejuall.com/CProperty/detail?num=6651232"
-      },
-      {
-        "photo": "images/listings/sanga/sanga-oil-6649973.jpg",
-        "desc": "\uc81c\uc8fc\uc2dc \uc774\ub3c4\uc774\ub3d9 \u00b7 \uc81c\uc8fc\uc2dc\uccad\uc778\uadfc\uc0c1\uac00/\uc81c\uc8fc\uc2dc\uc0ac\ubb34\uc2e4\uc784\ub300/\uc774\ub3c4\uc774\ub3d9\uc0c1\uac00\uc784\ub300",
-        "link": "https://www.jejuall.com/CProperty/detail?num=6649973"
-      },
-      {
-        "photo": "images/listings/photo-unavailable.svg",
-        "desc": "\uc81c\uc8fc\uc2dc \uc544\ub77c\uc77c\ub3d9 \u00b7 \uc544\ub77c\ucd08\uc778\uadfc/\uc2a4\uc704\uccb8\uc544\ud30c\ud2b8\uc778\uadfc/\ub2e4\uc591\ud55c\uc218\uc694\uce35\ud655\ubcf4\ud55c1\uce35\uc0c1\uac00\uc784\ub300",
-        "link": "https://www.jejuall.com/CProperty/detail?num=6649672"
       }
     ]
   },
   "land": {
     "title": "\ud1a0\uc9c0",
     "items": [
+      {
+        "photo": "images/listings/land/land-oil-6090848.jpg",
+        "desc": "\uc81c\uc8fc\uc2dc \ud55c\ub9bc\uc74d \ud55c\ub9bc\ub9ac \u00b7 \ud55c\ub9bc\ub3d9\uba85\ud1a0\uc9c0\ub9e4\ub9e4/\uc11c\ubd80\uc18c\ubc29\uc11c\uc778\uadfc",
+        "link": "https://www.jejuall.com/CProperty/detail?num=6090848"
+      },
       {
         "photo": "images/listings/land/land-oil-6086901.jpg",
         "desc": "\uc81c\uc8fc\uc2dc \uc624\ub77c\uc0bc\ub3d9 \u00b7 *\uc624\ub77c\uc0bc\ub3d9\uacf5\ub3d9\uc8fc\ud0dd\uc9c0*\uc790\uc5f0\ucde8\ub77d\uc9c0\uad6c*",
@@ -256,11 +262,6 @@
         "photo": "images/listings/land/land-oil-6649290.jpg",
         "desc": "\uc81c\uc8fc\uc2dc \uc544\ub77c\uc774\ub3d9 \u00b7 \uc544\ub77c\uc774\ub3d9\uc8fc\uac70\uc9c0\uc5ed\ud1a0\uc9c0\ub9e4\ub9e4/\uc5f0\ubd81\ub85c\uc811/2\ud544\uc9c0\ub9e4\ub9e4",
         "link": "https://www.jejuall.com/CProperty/detail?num=6649290"
-      },
-      {
-        "photo": "images/listings/land/land-oil-6623384.jpg",
-        "desc": "\uc81c\uc8fc\uc2dc \uc6a9\ub2f4\uc0bc\ub3d9 \u00b7 \uc6a9\ub2f4\uc8fc\uac70\uc9c0\uc5ed\ud1a0\uc9c0\ub9e4\ub9e4/\ub098\ub300\uc9c0+\uc804/\uc6a9\ub450\uc554\ud574\uc548\ub3c4\ub85c\uc778\uadfc",
-        "link": "https://www.jejuall.com/CProperty/detail?num=6623384"
       }
     ]
   },
@@ -268,14 +269,14 @@
     "title": "\uc0ac\uc5c5\ud655\uc7a5\uc758 \uc5f4\uc1e0 \uc54c\uc9dc \ucc3d\uace0 \ub9e4\ubb3c",
     "items": [
       {
+        "photo": "images/listings/warehouse/warehouse-oil-6675526.jpg",
+        "desc": "\uc81c\uc8fc\uc2dc \ub178\ud615\ub3d9 \u00b7 \uc81c\uc8fc\ub3c4\ucc3d\uace0\uc784\ub300/\ub178\ud615\ub3d9\ucc3d\uace0\uc784\ub300/\ucc3d\uace0\ubc0f\uadfc\ub9b0\uc0dd\ud65c\uc2dc\uc124/\ub300\ud615\ucc3d\uace0",
+        "link": "https://www.jejuall.com/CProperty/detail?num=6675526"
+      },
+      {
         "photo": "images/listings/warehouse/warehouse-oil-4762800.png",
         "desc": "\uc81c\uc8fc\uc2dc \uc624\ub4f1\ub3d9 \u00b7 *\uc560\uc870\ub85c\uc778\uadfc*\ucc3d\uace0\uc2dc\uc124\ub9e4\ub9e4*",
         "link": "https://www.jejuall.com/CProperty/detail?num=4762800"
-      },
-      {
-        "photo": "images/listings/warehouse/warehouse-oil-6588656.jpg",
-        "desc": "\uc81c\uc8fc\uc2dc \ub178\ud615\ub3d9 \u00b7 \uc81c\uc8fc\ub3c4\ucc3d\uace0\uc784\ub300/\ub178\ud615\ub3d9\ucc3d\uace0\uc784\ub300/\ucc3d\uace0\ubc0f\uadfc\ub9b0\uc0dd\ud65c\uc2dc\uc124/\ub300\ud615\ucc3d\uace0",
-        "link": "https://www.jejuall.com/CProperty/detail?num=6588656"
       },
       {
         "photo": "images/listings/warehouse/warehouse-oil-6570478.jpg",
@@ -313,6 +314,11 @@
     "title": "\uc778\uae30\ub9cc\uc810 \uc81c\uc8fc \uc544\ud30c\ud2b8",
     "items": [
       {
+        "photo": "images/listings/apartment/apt-oil-6675883.jpg",
+        "desc": "\uc81c\uc8fc\uc2dc \uc6a9\ub2f4\uc0bc\ub3d9 \u00b7 \ucd94\ucc9c/\uc6a9\ub450\uc554\ud604\ub3001\ucc28\uc544\ud30c\ud2b8 \ub9e4\ub9e4/\ub9ac\ubaa8\ub378\ub9c1\uc138\ub300/\ubc294\uac1c",
+        "link": "https://www.jejuall.com/CProperty/detail?num=6675883"
+      },
+      {
         "photo": "images/listings/apartment/apt-oil-6670184.jpg",
         "desc": "\uc81c\uc8fc\uc2dc \ub178\ud615\ub3d9 \u00b7 \ub178\ud615\uc911\ud765\uc5d0\uc2a4-\ud074\ub798\uc2a4\uc544\ud30c\ud2b8 \ub9e4\ub9e4/\ud0d1\uce35\uc758\ubcf5\uce35\uad6c\uc870/\uc62c\ub9ac\ubaa8\ub378\ub9c1",
         "link": "https://www.jejuall.com/CProperty/detail?num=6670184"
@@ -321,11 +327,6 @@
         "photo": "images/listings/apartment/apt-oil-6669962.jpg",
         "desc": "\uc81c\uc8fc\uc2dc \uc6a9\ub2f4\uc0bc\ub3d9 \u00b7 \uc6a9\ub450\uc554\ud604\ub3001\ucc28\uc544\ud30c\ud2b8 \ub9e4\ub9e4/\uc989\uc2dc\uc785\uc8fc\uac00\ub2a5/\uc77c\ubd80\ub9ac\ubaa8\ub378\ub9c1",
         "link": "https://www.jejuall.com/CProperty/detail?num=6669962"
-      },
-      {
-        "photo": "images/listings/apartment/apt-oil-6669925.jpg",
-        "desc": "\uc81c\uc8fc\uc2dc \uc6a9\ub2f4\uc0bc\ub3d9 \u00b7 \ucd94\ucc9c/\uc6a9\ub450\uc554\ud604\ub3001\ucc28\uc544\ud30c\ud2b8 \ub9e4\ub9e4/\ub9ac\ubaa8\ub378\ub9c1\uc138\ub300/\ubc294\uac1c",
-        "link": "https://www.jejuall.com/CProperty/detail?num=6669925"
       },
       {
         "photo": "images/listings/apartment/apt-oil-6666515.jpg",
@@ -347,6 +348,11 @@
   "featured-house": {
     "title": "\uc81c\uc8fc\ub85c\ub9dd \uc804\uc6d0\uc8fc\ud0dd/\ud0c0\uc6b4\ud558\uc6b0\uc2a4",
     "items": [
+      {
+        "photo": "images/listings/photo-unavailable.svg",
+        "desc": "\uc81c\uc8fc\uc2dc \ud55c\ub9bc\uc74d \ud611\uc7ac\ub9ac \u00b7 \ud611\uc7ac\ud39c\uc158\ub9e4\ub9e4/2\uac1c\ub3d9\uc8fc\ud0dd/\uc218\uc601\uc7a5\ubc14\ubca0\ud050\uc2dc\uc124\uc644\ube44/\ud611\uc7ac\ub2e8\ub3c5\uc8fc\ud0dd\ub9e4\ub9e4",
+        "link": "https://www.jejuall.com/CProperty/detail?num=4838314"
+      },
       {
         "photo": "images/listings/house/house-oil-6661449.jpg",
         "desc": "\uc81c\uc8fc\uc2dc \uc77c\ub3c4\uc774\ub3d9 \u00b7 \uc778\ud654\ucd08\uc778\uadfc/\uc77c\ub3c4\uc774\ub3d9\ub2e8\ub3c5\uc8fc\ud0dd/\uad6c\ub3c4\uc2ec\ub2e8\ub3c5\uc8fc\ud0dd/\uc81c\uc8fc\uc2dc\ub2e8\ub3c5\uc8fc\ud0dd",
@@ -371,11 +377,6 @@
         "photo": "images/listings/house/house-oil-6634884.jpg",
         "desc": "\uc11c\uadc0\ud3ec\uc2dc \uc548\ub355\uba74 \uc0ac\uacc4\ub9ac \u00b7 *\uc0ac\uacc4\ub9ac\uc0b0\ubc29\uc0b0\ubdf0*\uc0ac\uacc4\ub9ac\ub2e8\ub3c5\uc8fc\ud0dd\ub9e4\ub9e4*\uc0ac\uacc4\ub9ac\ub18d\uc5b4\ucd0c\ubbfc\ubc15*\uac8c\uc2a4\ud2b8\ud558\uc6b0\uc2a4*",
         "link": "https://www.jejuall.com/CProperty/detail?num=6634884"
-      },
-      {
-        "photo": "images/listings/house/house-oil-6634882.jpg",
-        "desc": "\uc11c\uadc0\ud3ec\uc2dc \ud45c\uc120\uba74 \uac00\uc2dc\ub9ac \u00b7 *\ud45c\uc120\uba74\uac00\uc2dc\ub9ac\ub2e8\ub3c5\uc8fc\ud0dd\ubc0f \ud1a0\uc9c0\ud3ec\ud568 \ub9e4\ub9e4*",
-        "link": "https://www.jejuall.com/CProperty/detail?num=6634882"
       }
     ]
   },
@@ -383,40 +384,45 @@
     "title": "\uc0c8\ucd9c\ubc1c \ub4e0\ub4e0\ud55c \uc0c1\uac00",
     "items": [
       {
+        "photo": "images/listings/sanga/sanga-oil-6094444.jpg",
+        "desc": "\uc81c\uc8fc\uc2dc \uc0bc\ub3c4\uc77c\ub3d9 \u00b7 *\uc0bc\ub3c4\uc77c\ub3d9\uc2e0\ucd95\uc0c1\uac00\uc784\ub300*\ub300\ud615\uc2e0\ucd95\uc0c1\uac00\uc784\ub300*\ub9c8\ud2b8,\uc218\ud37c\ucd94\ucc9c*",
+        "link": "https://www.jejuall.com/CProperty/detail?num=6094444"
+      },
+      {
+        "photo": "images/listings/sanga/sanga-oil-6675525.jpg",
+        "desc": "\uc81c\uc8fc\uc2dc \uc870\ucc9c\uc74d \uc2e0\ucd0c\ub9ac \u00b7 \uc870\ucc9c\ucd08\uc778\uadfc/\uc2e0\ubd81\ub85c\uc811\uc0c1\uac00\uc784\ub300/\uc870\ucc9c\uc0c1\uac00\uc784\ub300/\uc2e0\ucd0c\uc0c1\uac00\uc784\ub300",
+        "link": "https://www.jejuall.com/CProperty/detail?num=6675525"
+      },
+      {
+        "photo": "images/listings/sanga/sanga-oil-6675524.jpg",
+        "desc": "\uc81c\uc8fc\uc2dc \uc77c\ub3c4\uc77c\ub3d9 \u00b7 \uce60\uc131\ud1b5\uc0c1\uac00\uc784\ub300/\uc2a4\ud29c\ub514\uc624/\uae54\ub054\ud55c\ub0b4\ubd80/\uc0ac\ubb34\uc2e4",
+        "link": "https://www.jejuall.com/CProperty/detail?num=6675524"
+      },
+      {
+        "photo": "images/listings/sanga/sanga-oil-6671683.jpg",
+        "desc": "\uc81c\uc8fc\uc2dc \ub178\ud615\ub3d9 \u00b7 \ub178\ud615\ub3d9\uc2e0\ucd95\uc0c1\uac00\uc784\ub300/\ub300\ud615\uc0c1\uac00/\uc81c\uc8fc\uc2dc\ubcd1\uc758\uc6d0/\uc0ac\ubb34\uc2e4\uc784\ub300/",
+        "link": "https://www.jejuall.com/CProperty/detail?num=6671683"
+      },
+      {
+        "photo": "images/listings/sanga/sanga-oil-6671681.jpg",
+        "desc": "\uc81c\uc8fc\uc2dc \ub3c4\ub450\uc774\ub3d9 \u00b7 \ub3c4\ub450\ud574\uc548\ub3c4\ub85c\uc0c1\uac00\uc784\ub300/\uc81c\uc8fc\uc624\uc158\ubdf0\uc0c1\uac00\uc784\ub300/\ubbf8\uc6a9\uc2e4/\uc6e8\ub529\uc0f5/\uc2a4\ud29c\ub514\uc624",
+        "link": "https://www.jejuall.com/CProperty/detail?num=6671681"
+      },
+      {
         "photo": "images/listings/sanga/sanga-oil-6669975.jpg",
         "desc": "\uc81c\uc8fc\uc2dc \uc6a9\ub2f4\uc0bc\ub3d9 \u00b7 \uc6a9\ub2f4\ud574\uc548\ub3c4\ub85c\uc0c1\uac00/\uc0c1\uac00\uac74\ubb3c\uc784\ub300/\ud574\uc548\ub3c4\ub85c/\uc81c\uc8fc\uacf5\ud56d\uc778\uadfc",
         "link": "https://www.jejuall.com/CProperty/detail?num=6669975"
-      },
-      {
-        "photo": "images/listings/sanga/sanga-oil-6658684.png",
-        "desc": "\uc81c\uc8fc\uc2dc \uc5f0\ub3d9 \u00b7 \ud55c\ub77c\uc218\ubaa9\uc6d0\uc778\uadfc/\uc5f0\ub3d91\uce35\uc0c1\uac00\uc784\ub300/\uc5f0\ub3d9\uc74c\uc2dd\uc810\uc784\ub300/\uc8fc\ucc28\ud3b8\ub9ac",
-        "link": "https://www.jejuall.com/CProperty/detail?num=6658684"
-      },
-      {
-        "photo": "images/listings/sanga/sanga-oil-6651234.jpg",
-        "desc": "\uc81c\uc8fc\uc2dc \uc678\ub3c4\uc77c\ub3d9 \u00b7 \uc678\ub3c4\uc77c\ub3d9\ucc3d\uace0\uc784\ub300/\uc81c\uc8fc\uc2dc\ucc3d\uace0\uc784\ub300",
-        "link": "https://www.jejuall.com/CProperty/detail?num=6651234"
-      },
-      {
-        "photo": "images/listings/sanga/sanga-oil-6651232.jpg",
-        "desc": "\uc81c\uc8fc\uc2dc \ub178\ud615\ub3d9 \u00b7 \ub178\ud615\ub3d9\uc0c1\uac00\ub9e4\ub9e4/\ub178\ud615\uc624\uac70\ub9ac\uc778\uadfc/\uc8fc\ucc28\uc7a5\uc644\ube44/",
-        "link": "https://www.jejuall.com/CProperty/detail?num=6651232"
-      },
-      {
-        "photo": "images/listings/sanga/sanga-oil-6649973.jpg",
-        "desc": "\uc81c\uc8fc\uc2dc \uc774\ub3c4\uc774\ub3d9 \u00b7 \uc81c\uc8fc\uc2dc\uccad\uc778\uadfc\uc0c1\uac00/\uc81c\uc8fc\uc2dc\uc0ac\ubb34\uc2e4\uc784\ub300/\uc774\ub3c4\uc774\ub3d9\uc0c1\uac00\uc784\ub300",
-        "link": "https://www.jejuall.com/CProperty/detail?num=6649973"
-      },
-      {
-        "photo": "images/listings/photo-unavailable.svg",
-        "desc": "\uc81c\uc8fc\uc2dc \uc544\ub77c\uc77c\ub3d9 \u00b7 \uc544\ub77c\ucd08\uc778\uadfc/\uc2a4\uc704\uccb8\uc544\ud30c\ud2b8\uc778\uadfc/\ub2e4\uc591\ud55c\uc218\uc694\uce35\ud655\ubcf4\ud55c1\uce35\uc0c1\uac00\uc784\ub300",
-        "link": "https://www.jejuall.com/CProperty/detail?num=6649672"
       }
     ]
   },
   "hero-apt": {
     "title": "\uc778\uae30\uc788\ub294 \uc81c\uc8fc\ub3c4 \uc544\ud30c\ud2b8",
     "items": [
+      {
+        "photo": "images/listings/apartment/apt-kcr-89499705.jpg",
+        "desc": "\uc6a9\ub2f4\uc0bc\ub3d9 \u00b7 \uc6a9\ub450\uc554\ud604\ub3001\ucc28 104\ub3d9 \ucd94\ucc9c/\uc6a9\ub450\uc554\ud604\ub3001\ucc28\uc544\ud30c\ud2b8 \ub9e4\ub9e4/\ub9ac\ubaa8\ub378\ub9c1\uc138\ub300/\ubc294\uac1c 161/134",
+        "link": "https://land.jejukcr.com/offer/89499705"
+      },
       {
         "photo": "images/listings/apartment/apt-kcr-89358623.jpg",
         "desc": "\uc0bc\ub3c4\uc77c\ub3d9 \u00b7 \ud55c\uc131\ubca0\ub974\ub7282\ucc28 1\ub3d9 \uc11c\uc0ac\ub77c\uc0ac\uac70\ub9ac/\ud55c\uc131\ubca0\ub974\ub7282\ucc28\uc544\ud30c\ud2b8\ub9e4\ub9e4/ 107/84",
@@ -438,14 +444,9 @@
         "link": "https://land.jejukcr.com/offer/89358587"
       },
       {
-        "photo": "images/listings/apartment/apt-kcr-89358572.jpg",
-        "desc": "\uc560\uc6d4\uc74d \ud558\uadc01\ub9ac \u00b7 \uae30\ub8e1\ube44\uce58\ud558\uc784 A\ub3d9 \uc560\uc6d4\ud558\uadc0\uc544\ud30c\ud2b8\ub144\uc138/\uae30\ub8e1\ube44\uce58\ud558\uc784/\ud558\uadc0\uc4f0\ub9ac\ub8f8\ub144\uc138/\uc560\uc6d4\uc544\ud30c\ud2b8\ub144\uc138 104/84",
-        "link": "https://land.jejukcr.com/offer/89358572"
-      },
-      {
-        "photo": "images/listings/apartment/apt-kcr-89438578.jpg",
-        "desc": "\ub178\ud615\ub3d9 \u00b7 \ub178\ud615\uc911\ud765\uc5d0\uc2a4\ud074\ub798\uc2a4(\ubbf8\ub9ac\ub0b4\ub9c8\uc744) 107\ub3d9 \ub178\ud615\uc911\ud765\uc5d0\uc2a4-\ud074\ub798\uc2a4\uc544\ud30c\ud2b8 \ub9e4\ub9e4/\ud0d1\uce35/\uc62c\ub9ac\ubaa8\ub378\ub9c1/\ubbf8\ub9ac\ub0b4\ub9c8\uc744/\uc911\ud765\uc5d0\uc2a4 173/149",
-        "link": "https://land.jejukcr.com/offer/89438578"
+        "photo": "images/listings/apartment/apt-kcr-89243370.jpg",
+        "desc": "\uc544\ub77c\uc77c\ub3d9 \u00b7 \uc5fc\uad11 4\ub3d9 \uc5fc\uad11\uc544\ud30c\ud2b8 \ub9e4\ub9e4/\uc62c\ub9ac\ubaa8\ub378\ub9c1/\uc544\ub77c\uc77c\ub3d9\uc544\ud30c\ud2b8\ub9e4\ub9e4 62/46",
+        "link": "https://land.jejukcr.com/offer/89243370"
       }
     ]
   },
@@ -453,14 +454,14 @@
     "title": "\uc0ac\uc5c5\uc798\ub418\ub294 \uc0c1\uac00 \uc18c\uac1c",
     "items": [
       {
+        "photo": "images/listings/sanga/sanga-kcr-89517578.jpg",
+        "desc": "\ub178\ud615\ub3d9 \u00b7 \uc77c\ubc18\uc0c1\uac00 (\ub2e4\uc6a9\ub3c4/\ube48\uc810\ud3ec) \ucd94\ucc9c/\ub178\ud615\ub3d9\uc0c1\uac00\ub9e4\ub9e4/\ub178\ud615\uc624\uac70\ub9ac\uc778\uadfc/\uc8fc\ucc28\uc7a5\uc644\ube44/ 177/177",
+        "link": "https://land.jejukcr.com/offer/89517578"
+      },
+      {
         "photo": "images/listings/sanga/sanga-kcr-89358543.jpg",
         "desc": "\ub3c4\ub0a8\ub3d9 \u00b7 \uc77c\ubc18\uc0c1\uac00 (\ub2e4\uc6a9\ub3c4/\ube48\uc810\ud3ec) \ub3c4\ub0a8\ucd08\uc778\uadfc/\ud574\ubaa8\ub85c\ub9ac\uce58\ud790\uc544\ud30c\ud2b8\uc778\uadfc/\uc8fc\ucc28\ud3b8\ub9ac/4\uce35\uc0c1\uac00\uc784\ub300/\uce74\ud398/\ud504\ub79c\ucc28\uc774\uc988/\uc0ac 184/184",
         "link": "https://land.jejukcr.com/offer/89358543"
-      },
-      {
-        "photo": "images/listings/sanga/sanga-kcr-89358536.jpg",
-        "desc": "\ub178\ud615\ub3d9 \u00b7 \uc77c\ubc18\uc0c1\uac00 (\ub2e4\uc6a9\ub3c4/\ube48\uc810\ud3ec) \ub178\ud615\ub3d9\uc2e0\ucd95\uc0c1\uac00\uc784\ub300/\ub300\ud615\uc0c1\uac00/\uc81c\uc8fc\uc2dc\ubcd1\uc758\uc6d0/\uc0ac\ubb34\uc2e4\uc784\ub300/ 124/124",
-        "link": "https://land.jejukcr.com/offer/89358536"
       },
       {
         "photo": "images/listings/sanga/sanga-kcr-89358525.jpg",
@@ -493,11 +494,6 @@
         "link": "https://land.jejukcr.com/offer/89358582"
       },
       {
-        "photo": "images/listings/house/house-kcr-89358511.jpg",
-        "desc": "\uc77c\ub3c4\uc774\ub3d9 \u00b7 \ub2e8\ub3c5 \uc778\ud654\ucd08\uc778\uadfc/\uc77c\ub3c4\uc774\ub3d9\ub2e8\ub3c5\uc8fc\ud0dd/\uad6c\ub3c4\uc2ec\ub2e8\ub3c5\uc8fc\ud0dd/\uc81c\uc8fc\uc2dc\ub2e8\ub3c5\uc8fc\ud0dd 152/59",
-        "link": "https://land.jejukcr.com/offer/89358511"
-      },
-      {
         "photo": "images/listings/house/house-kcr-89358504.jpg",
         "desc": "\uc0bc\ub3c4\uc774\ub3d9 \u00b7 \ub2e8\ub3c5 \uae09\ub9e4/\uc0bc\ub3c4\uc774\ub3d9\ub2e8\ub3c5\uc8fc\ud0dd\ub9e4\ub9e4/\uc911\uc559\uc5ec\uc911\uc778\uadfc/\ub9c8\ub2f9\uc788\ub294\ub2e8\ub3c5\uc8fc\ud0dd\ub9e4\ub9e4 149",
         "link": "https://land.jejukcr.com/offer/89358504"
@@ -506,6 +502,11 @@
         "photo": "images/listings/house/house-kcr-89358500.jpg",
         "desc": "\uc11c\ud64d\ub3d9 \u00b7 \ub2e8\ub3c5 \uc11c\uadc0\uc11c\ucd08\ub4f1\uc778\uadfc/\uc11c\uadc0\ud3ec\ub2e8\ub3c5\uc8fc\ud0dd/\uc11c\uadc0\ud3ec2\uce35\ub2e8\ub3c5/\uc11c\uadc0\ud3ec\uc2dc\uccad\uc778\uadfc 211/76",
         "link": "https://land.jejukcr.com/offer/89358500"
+      },
+      {
+        "photo": "images/listings/house/house-kcr-89517155.jpg",
+        "desc": "\ub0a8\uc6d0\uc74d \ud0dc\ud765\ub9ac \u00b7 \ub2e8\ub3c5 \ud0dc\ud765\ucd08\uc778\uadfc/\ub0a8\uc6d0\ud0c0\uc6b4\ud558\uc6b0\uc2a4\ub144\uc138/\uc18c\ud615\ubc18\ub824\ub3d9\ubb3c\uac00\ub2a5 300",
+        "link": "https://land.jejukcr.com/offer/89517155"
       },
       {
         "photo": "images/listings/house/house-kcr-89446652.jpg",
@@ -523,14 +524,19 @@
     "title": "\uba4b\uacfc \uc2e4\uc18d \ud504\ub9ac\ubbf8\uc5c4 \ube4c\ub77c",
     "items": [
       {
+        "photo": "images/listings/villa/villa-kcr-89517968.jpg",
+        "desc": "\uc560\uc6d4\uc74d \ud558\uadc02\ub9ac \u00b7 \ub2e4\uc138\ub300 - \ub9c8\ud06c\ud790\uc560\uc6d46\ucc28 102\ub3d9 \ub9c8\ud06c\ud790\uc560\uc6d46\ucc28/\ud558\uadc0\uc2e0\ucd95/\ud558\uadc0\ucd08\uadc0\uc77c\uc911/\uc804\uc138\ub300\ud0dc\uc591\uad11\uc2dc\uc124 108/84",
+        "link": "https://land.jejukcr.com/offer/89517968"
+      },
+      {
+        "photo": "images/listings/villa/villa-kcr-89517920.jpg",
+        "desc": "\uc624\ub77c\uc0bc\ub3d9 \u00b7 \ub2e4\uc138\ub300 - \uc9c4\uc544\ud0c0\uc6b42\ucc28 \uac00\ub3d9 \uc624\ub77c\uc0bc\ub3d9\uacf5\ub3d9\uc8fc\ud0dd/\uc624\ub77c\ucd08/\uc624\ub77c\ub3d9\uc4f0\ub9ac\ub8f8\ube4c\ub77c/\uc9c4\uc544\ud0c0\uc6b42\ucc28\ub9e4\ub9e4/ 82/71",
+        "link": "https://land.jejukcr.com/offer/89517920"
+      },
+      {
         "photo": "images/listings/villa/villa-kcr-89434748.jpg",
         "desc": "\uc0bc\uc591\uc774\ub3d9 \u00b7 \ub2e4\uc138\ub300 - \ubbfc\uc6b0\uc8fc\ud0dd \ub098\ub3d9 \uc0bc\uc591\uc774\ub3d9\uc4f0\ub9ac\ub8f8/\uc0bc\ud654\uc9c0\uad6c/\ub9ac\ubaa8\ub378\ub9c1\uc138\ub300/\ubbfc\uc6b0\uc8fc\ud0dd 54/45",
         "link": "https://land.jejukcr.com/offer/89434748"
-      },
-      {
-        "photo": "images/listings/villa/villa-kcr-89395899.jpg",
-        "desc": "\ub3c4\ud3c9\ub3d9 \u00b7 \uc5f0\ub9bd - JDS\ube4c\ub9ac\uc9c0 102\ub3d9 \ub3c4\ud3c9\ub3d9JDS\ube4c\ub9ac\uc9c0\ub9e4\ub9e4/jds\ube4c\ub9ac\uc9c0/\uc62c\ub9ac\ubaa8\ub378\ub9c1/\uc794\ub514\ub9c8\ub2f9/ 100/84",
-        "link": "https://land.jejukcr.com/offer/89395899"
       },
       {
         "photo": "images/listings/villa/villa-kcr-89374385.jpg",
@@ -546,11 +552,6 @@
         "photo": "images/listings/villa/villa-kcr-89374379.jpg",
         "desc": "\uc624\ub4f1\ub3d9 \u00b7 \ub2e4\uc138\ub300 - \uc624\ub4f1\ud734\uc5482\ucc28 101\ub3d9 \uc624\ub4f1\ud734\uc5482\ucc28/\uc544\ub77c\ucd08\ud559\uad70/\uc81c\uc8fc\uc2dc\uc4f0\ub9ac\ub8f8\ub9e4\ub9e4/\uc81c\uc8fc\ube4c\ub77c\ub9e4\ub9e4 82/72",
         "link": "https://land.jejukcr.com/offer/89374379"
-      },
-      {
-        "photo": "images/listings/villa/villa-kcr-89374377.jpg",
-        "desc": "\uc560\uc6d4\uc74d \ud558\uadc02\ub9ac \u00b7 \ub2e4\uc138\ub300 - \ub9c8\ud06c\ud790\uc560\uc6d46\ucc28 102\ub3d9 \ub9c8\ud06c\ud790\uc560\uc6d46\ucc28/\ud558\uadc0\uc2e0\ucd95/\ud558\uadc0\ucd08\uadc0\uc77c\uc911/\uc804\uc138\ub300\ud0dc\uc591\uad11\uc2dc\uc124 108/84",
-        "link": "https://land.jejukcr.com/offer/89374377"
       }
     ]
   },
