@@ -47,6 +47,7 @@
   // 2026-11-25: 5일장·제주교차로 최신 유형별 순위를 반영.
   // 2026-11-30: 5일장·제주교차로 최신 유형별 순위를 반영.
   // 2026-12-05: 5일장·제주교차로 최신 유형별 순위를 반영.
+  // 2026-12-09: 제주교차로 창고 매물 2건만 상세 및 사진 확인 후 교체.
   var LISTING_DATA = {
   "nohyeong-apt": {
     "title": "\uc544\ud30c\ud2b8",
@@ -302,6 +303,11 @@
         "link": "https://www.jejuall.com/CProperty/detail?num=6328388"
       },
       {
+        "photo": "images/listings/warehouse/warehouse-kcr-90201902.jpg",
+        "desc": "\uc81c\uc8fc\uc2dc \uc560\uc6d4\uc74d \uc2e0\uc5c4\ub9ac \u00b7 \uc2e0\uc5c4\ub9ac\uc2e0\ucd95\uae09\ucc3d\uace0\uc784\ub300/\uc911\uc0b0\uac04\ub3c4\ub85c\uc778\uadfc",
+        "link": "https://land.jejukcr.com/offer/90201902"
+      },
+      {
         "photo": "images/listings/warehouse/warehouse-kcr-89803442.jpg",
         "desc": "\uc560\uc6d4\uc74d \uc2e0\uc5c4\ub9ac \u00b7 \ucc3d\uace0 \uc2e0\uc5c4\ub9ac\uc2e0\ucd95\uae09\ucc3d\uace0\uc784\ub300/\uc911\uc0b0\uac04\ub3c4\ub85c\uc778\uadfc 661/166",
         "link": "https://land.jejukcr.com/offer/89803442"
@@ -312,14 +318,9 @@
         "link": "https://land.jejukcr.com/offer/89747243"
       },
       {
-        "photo": "images/listings/warehouse/warehouse-kcr-89747224.jpg",
-        "desc": "\uc560\uc6d4\uc74d \uc560\uc6d4\ub9ac \u00b7 \ucc3d\uace0 \uc560\uc6d4\ucc3d\uace0\ub9e4\ub9e4/\uc560\uc6d4\ucc3d\uace0\uadfc\uc0dd\ub9e4\ub9e4/\uc2e0\ucd95\uae09 398/158",
-        "link": "https://land.jejukcr.com/offer/89747224"
-      },
-      {
-        "photo": "images/listings/warehouse/warehouse-kcr-89131263.png",
-        "desc": "\uc624\ub4f1\ub3d9 \u00b7 \ucc3d\uace0 \uc560\uc870\ub85c\uc778\uadfc/\ucc3d\uace0\uc2dc\uc124\ub9e4\ub9e4 1,157/230",
-        "link": "https://land.jejukcr.com/offer/89131263"
+        "photo": "images/listings/warehouse/warehouse-kcr-90062156.jpg",
+        "desc": "\uc81c\uc8fc\uc2dc \uc560\uc6d4\uc74d \uc560\uc6d4\ub9ac \u00b7 \uc560\uc6d4\ucc3d\uace0\ub9e4\ub9e4/\uc560\uc6d4\ucc3d\uace0\uadfc\uc0dd\ub9e4\ub9e4/\uc2e0\ucd95\uae09",
+        "link": "https://land.jejukcr.com/offer/90062156"
       }
     ]
   },
